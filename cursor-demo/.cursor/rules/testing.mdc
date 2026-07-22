@@ -1,0 +1,12 @@
+---
+description: Testing conventions
+globs: "**/*.test.ts"
+---
+
+# Testing conventions
+
+- Tests use Vitest. Co-locate test files next to the code as `*.test.ts`.
+- Each test file must cover the happy path plus at least one edge case
+  (empty input, boundary value, and invalid input).
+- Name tests with the pattern: `describe('<unit>')` > `it('should <behavior> when <condition>')`.
+- Do not mock the module under test. Mock only external boundaries.

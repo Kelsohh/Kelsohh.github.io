@@ -1,0 +1,15 @@
+---
+description: Core engineering standards for the demo service
+alwaysApply: true
+---
+
+# Engineering standards
+
+- All public functions must validate their inputs and throw a typed `ValidationError`
+  (see `src/errors.ts`) on invalid input rather than returning `null` or `undefined`.
+- Never use `any`. Prefer explicit types and discriminated unions.
+- Monetary amounts are always integer cents. Never store or compute money as floats.
+- Discounts are expressed as an integer percentage (0–100), not a fraction.
+- All modules must log through the shared `logger` in `src/utils/logger.ts`.
+  Do not use `console.log` or `process.stdout.write` directly.
+- Every bug fix must ship with a regression test that fails before the fix.

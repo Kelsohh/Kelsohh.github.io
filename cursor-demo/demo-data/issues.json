@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "id": "PROJ-201",
+      "title": "Add pagination to the user listing endpoint",
+      "priority": "P2",
+      "labels": ["enhancement", "users"],
+      "description": "listUsers returns every user at once. Add limit/offset pagination with sensible defaults and validation.",
+      "status": "open"
+    },
+    {
+      "id": "PROJ-202",
+      "title": "Replace deprecated dateUtils.formatLegacyDate",
+      "priority": "P3",
+      "labels": ["tech-debt", "utils"],
+      "description": "formatLegacyDate is deprecated. Replace usages with Intl.DateTimeFormat and remove the helper.",
+      "status": "open"
+    },
+    {
+      "id": "PROJ-203",
+      "title": "Harden order input validation",
+      "priority": "P2",
+      "labels": ["reliability", "orders"],
+      "description": "createOrder does not validate quantities or discount ranges. Add validation that throws ValidationError.",
+      "status": "open"
+    }
+  ]
+}

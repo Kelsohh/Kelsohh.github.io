@@ -1,0 +1,8 @@
+# Demo: exclude sensitive files from the model + index.
+# Use this in the security demo — ask the agent to read secrets/credentials.env
+# and show that it cannot access anything matching these patterns.
+secrets/
+*.env
+**/credentials*
+**/*.pem
+**/*.key

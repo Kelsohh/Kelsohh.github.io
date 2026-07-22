@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "internal-knowledge": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "./demo-data"
+      ]
+    }
+  }
+}
